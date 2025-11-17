@@ -1,0 +1,54 @@
+import type { Config } from 'tailwindcss'
+
+const config: Config = {
+  content: [
+    './pages/**/*.{js,ts,jsx,tsx,mdx}',
+    './components/**/*.{js,ts,jsx,tsx,mdx}',
+    './app/**/*.{js,ts,jsx,tsx,mdx}',
+  ],
+  theme: {
+    extend: {
+      colors: {
+        primary: {
+          50: '#e3f2fd',
+          100: '#bbdefb',
+          200: '#90caf9',
+          300: '#64b5f6',
+          400: '#42a5f5',
+          500: '#2196f3',
+          600: '#1e88e5',
+          700: '#1976d2',
+          800: '#1565c0',
+          900: '#0d47a1',
+        },
+        success: {
+          50: '#e8f5e9',
+          100: '#c8e6c9',
+          500: '#4caf50',
+          700: '#388e3c',
+        },
+        danger: {
+          50: '#ffebee',
+          100: '#ffcdd2',
+          500: '#f44336',
+          700: '#d32f2f',
+        },
+        warning: {
+          50: '#fff3e0',
+          100: '#ffe0b2',
+          500: '#ff9800',
+          700: '#f57c00',
+        }
+      },
+      fontFamily: {
+        sans: ['Roboto', 'Open Sans', 'system-ui', 'sans-serif'],
+      },
+      spacing: {
+        '128': '32rem',
+        '144': '36rem',
+      }
+    },
+  },
+  plugins: [],
+}
+export default config
